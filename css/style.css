@@ -1,0 +1,35 @@
+.sidebar {
+    top: 0;
+    left: 0;
+    width: 200px;
+    background-color: #181818;
+    height: 100vh;
+    padding: 1rem;
+    z-index: 2;
+}
+
+.navbar {
+    top: 0;
+    height: 10vh;
+    width: calc(100% - 200px);
+    left: 200px;
+    z-index: 1;
+}
+
+.sidebar a {
+    color: white;
+    display: flex;
+    flex-flow: row nowrap;
+
+}
+
+.sidebar span {
+    margin-left: 0.75rem;
+}
+
+.content-main {
+    position: relative;
+    top: 10vh;
+    left: 200px;
+    width: calc(100% - 200px);
+}
