@@ -1,0 +1,24 @@
+@media (max-width: 768px) {
+    .sidebar span {
+        display: none;
+    }
+
+    .sidebar {
+        width: 70px;
+    }
+
+    .sidebar ul {
+        margin-top: 2rem;
+        text-align: center;
+    }
+
+    .navbar {
+        left: 70px;
+        width: calc(100% - 70px);
+    }
+
+    .content-main {
+        left: 70px;
+        width: calc(100% - 70px);
+    }
+}
