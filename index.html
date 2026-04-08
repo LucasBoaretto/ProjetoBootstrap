@@ -8,6 +8,7 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="css/media.css">
     <title>Projeto Bootstrap</title>
 </head>
 
@@ -48,7 +49,7 @@
                 </ul>
                 <form class="d-flex" role="search">
                     <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                    <button class="btn btn-outline-success" type="submit">Search</button>
+                    <button class="btn btn-outline-warning" type="submit">Search</button>
                 </form>
             </div>
         </div>
@@ -79,50 +80,138 @@
         <!-- estrutura da responsividade -->
         <div class="container">
             <div class="row">
+                <div
+                    class="banner d-flex flex-column text-light justify-content-center align-items-center m-2 rounded-3">
+                    <h1>Transforme sua presença</h1>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus neque itaque reiciendis
+                        voluptatem corporis eligendi, exercitationem suscipit dolor eveniet architecto sunt nam soluta
+                        aliquam provident, iusto omnis maiores quibusdam necessitatibus.</p>
+                    <a href="#" class="btn btn-warning">Saiba mais</a>
+                </div>
+            </div>
+            <div class="row">
                 <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="card">
-                        <img src="./images/e53ba2187f7c79a38065095726dd3d94.jpg" class="card-img-top" alt="...">
+                    <div class="card mt-2">
+                        <img src="./images/pexels-natia-goglidze-2148069520-36719390.jpg" class="card-img-top"
+                            alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Card title</h5>
-                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk
                                 of the card’s content.</p>
                             <a href="#" class="btn btn-primary">Go somewhere</a>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="card">
-                        <img src="./images/e53ba2187f7c79a38065095726dd3d94.jpg" class="card-img-top" alt="...">
+                    <div class="card mt-2">
+                        <img src="./images/pexels-natia-goglidze-2148069520-36719390.jpg" class="card-img-top"
+                            alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Card title</h5>
-                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk
                                 of the card’s content.</p>
                             <a href="#" class="btn btn-primary">Go somewhere</a>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="card">
-                        <img src="./images/e53ba2187f7c79a38065095726dd3d94.jpg" class="card-img-top" alt="...">
+                    <div class="card mt-2">
+                        <img src="./images/pexels-natia-goglidze-2148069520-36719390.jpg" class="card-img-top"
+                            alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Card title</h5>
-                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk
                                 of the card’s content.</p>
                             <a href="#" class="btn btn-primary">Go somewhere</a>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="card">
-                        <img src="./images/e53ba2187f7c79a38065095726dd3d94.jpg" class="card-img-top" alt="...">
+                    <div class="card mt-2">
+                        <img src="./images/pexels-natia-goglidze-2148069520-36719390.jpg" class="card-img-top"
+                            alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Card title</h5>
-                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk
                                 of the card’s content.</p>
                             <a href="#" class="btn btn-primary">Go somewhere</a>
                         </div>
                     </div>
                 </div>
+            </div>
+            <div class="row mt-3 pb-3">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th><label for=""><input type="checkbox" name="" id=""></label></th>
+                            <th>Código</th>
+                            <th>Nome</th>
+                            <th>Profissão</th>
+                            <th>Contato</th>
+                            <th>Formação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><label for=""><input type="checkbox" name="" id=""></label></td>
+                            <td>1045</td>
+                            <td>João Souza</td>
+                            <td>Eletricista</td>
+                            <td>joao.souza@email.com</td>
+                            <td>Curso Técnico</td>
+                        </tr>
+                        <tr>
+                            <td><label for=""><input type="checkbox" name="" id=""></label></td>
+                            <td>2391</td>
+                            <td>Ana Costa</td>
+                            <td>Desenvolvedora Web</td>
+                            <td>ana.dev@email.com</td>
+                            <td>Ciência da Computação</td>
+                        </tr>
+                        <tr>
+                            <td><label for=""><input type="checkbox" name="" id=""></label></td>
+                            <td>8472</td>
+                            <td>Carlos Mendes</td>
+                            <td>Professor</td>
+                            <td>carlos.mendes@email.com</td>
+                            <td>Letras</td>
+                        </tr>
+                        <tr>
+                            <td><label for=""><input type="checkbox" name="" id=""></label></td>
+                            <td>5109</td>
+                            <td>Beatriz Lima</td>
+                            <td>Designer Gráfico</td>
+                            <td>bia.lima@email.com</td>
+                            <td>Design</td>
+                        </tr>
+                        <tr>
+                            <td><label for=""><input type="checkbox" name="" id=""></label></td>
+                            <td>3624</td>
+                            <td>Rafael Oliveira</td>
+                            <td>Contador</td>
+                            <td>rafael.contador@email.com</td>
+                            <td>Ciências Contábeis</td>
+                        </tr>
+                        <tr>
+                            <td><label for=""><input type="checkbox" name="" id=""></label></td>
+                            <td>7918</td>
+                            <td>Fernanda Rocha</td>
+                            <td>Arquiteta</td>
+                            <td>fernanda.arq@email.com</td>
+                            <td>Arquitetura e Urbanismo</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td>Total de Registros:</td>
+                            <td colspan="5">6</td>
+                        </tr>
+                    </tfoot>
+                </table>
             </div>
         </div>
     </main>

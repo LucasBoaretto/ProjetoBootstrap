@@ -33,3 +33,13 @@
     left: 200px;
     width: calc(100% - 200px);
 }
+
+.banner {
+    position: relative;
+    min-height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5)),
+        url('https://images.pexels.com/photos/36729918/pexels-photo-36729918.jpeg');
+    background-size: cover;
+    background-position: center;
+    width: calc(100% - 1rem);
+}
